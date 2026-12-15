@@ -4,6 +4,7 @@ A sleek, state-of-the-art task management web application built with pure HTML5,
 
 ![TaskFlow Pro Preview](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)
 ![Tech Stack](https://img.shields.io/badge/Stack-HTML5%20•%20CSS3%20•%20JavaScript-6366f1?style=for-the-badge)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-taskflowproapp.pages.dev-f38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://taskflowproapp.pages.dev/)
 
 ---
 
